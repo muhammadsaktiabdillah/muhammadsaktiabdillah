@@ -24,7 +24,7 @@
  HOBI     : Ngoding, Main Game, Turu
 ```
 
-## 👻 Tech Stack
+## 👻 Hal Yang "Akan di Kuasai"
 
 <div align="center">
 

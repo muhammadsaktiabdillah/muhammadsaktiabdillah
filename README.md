@@ -32,7 +32,7 @@
 
 </div>
 
-## 🍒 Game Contribution (Pac-Man memakan kontribusimu)
+## 🍒 Pac Man
 
 <div align="center">
 

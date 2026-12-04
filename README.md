@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&pause=1000&color=FFE600&center=true&vCenter=true&width=700&height=60&lines=PLAYER+1+READY...;HI%2C+I'M+NAMA+KAMU;INSERT+COIN+TO+CONTINUE" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&pause=1000&color=FFE600&center=true&vCenter=true&width=700&height=60&lines=PLAYER+1+READY...;HI%2C+I'M+MSA+;INSERT+COIN+TO+CONTINUE" alt="Typing SVG" />
 
 <img src="https://img.shields.io/badge/-%E1%97%A7%C2%B7%C2%B7%C2%B7%E1%97%A3%C2%B7%C2%B7%C2%B7%E1%97%A3%C2%B7%C2%B7%C2%B7%E1%97%A3-000000?style=for-the-badge" alt="pacman" />
 

@@ -17,11 +17,11 @@
 ## 🕹️ About Me
 
 ```text
-> NAMA     : Muhammad Sakti Abdillah
-> LEVEL    : Mahasiswa
-> FOKUS    : Web Development
-> Moto     : Mencapai Rank IMO
-> HOBI     : Ngoding, Main Game, Turu
+ NAMA     : Muhammad Sakti Abdillah
+ LEVEL    : Mahasiswa
+ FOKUS    : Web Development
+ Moto     : Mencapai Rank IMO
+ HOBI     : Ngoding, Main Game, Turu
 ```
 
 ## 👻 Tech Stack

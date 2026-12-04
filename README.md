@@ -28,7 +28,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,python,git,github,vscode,codeblocks&theme=dark" alt="tech stack" />
+<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,python,git,github,vscode&theme=dark" alt="tech stack" />
 
 </div>
 

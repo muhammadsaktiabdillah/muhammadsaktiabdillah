@@ -29,7 +29,7 @@
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,python,git,github,vscode&theme=dark" alt="tech stack" />
-<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+<img src="https://img.shields.io/badge/%20%20%20-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
 
 </div>
 

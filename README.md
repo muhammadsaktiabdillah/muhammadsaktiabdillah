@@ -24,7 +24,7 @@
  HOBI     : Ngoding, Main Game, Turu
 ```
 
-## 👻 Hal Yang "Akan di Kuasai"
+## 😋 Hal Yang "Akan di Kuasai"
 
 <div align="center">
 
@@ -32,7 +32,7 @@
 
 </div>
 
-## 🍒 Pac Man
+## 🍒 Keaktifan
 
 <div align="center">
 
@@ -52,7 +52,7 @@
 
 </div>
 
-## 📫 Hubungi Saya
+☎ ##  Hubungi Saya
 
 <div align="center">
 

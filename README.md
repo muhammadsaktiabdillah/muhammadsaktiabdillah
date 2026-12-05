@@ -25,7 +25,6 @@
   FOKUS    : Web Development
   MOTO     : Mencapai Rank IMO
   HOBI     : Ngoding, Main Game, Turu
-  LEVEL    : ██████░░░░  Terus naik level
 ◥■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◤
 ```
 

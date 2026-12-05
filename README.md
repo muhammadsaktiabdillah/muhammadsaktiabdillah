@@ -20,7 +20,7 @@
 ```text
 ◢■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◣
   NAMA     : Muhammad Sakti Abdillah
-  CLASS    : Mahasiswa
+  STATUS   : Mahasiswa
   FOKUS    : Web Development
   MOTO     : Mencapai Rank IMO
   HOBI     : Ngoding, Main Game, Turu

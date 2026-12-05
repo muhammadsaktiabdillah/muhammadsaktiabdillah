@@ -19,17 +19,15 @@
 
 ```text
 ◢■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◣
-  ID       : MSA-001
   NAMA     : Muhammad Sakti Abdillah
   CLASS    : Mahasiswa
   FOKUS    : Web Development
   MOTO     : Mencapai Rank IMO
   HOBI     : Ngoding, Main Game, Turu
-  LEVEL    : ██████░░░░  Terus naik level
 ◥■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◤
 ```
 
-## ◈ Hal yang "Akan Dikuasai"
+## ◈ Hal yang "Akan Dikuasai" 😋
 
 <div align="center">
 
@@ -38,7 +36,7 @@
 </div>
 
 
-## ◈ Keaktifan
+## ◈ Keaktifan 👾
 
 <div align="center">
 
@@ -64,7 +62,7 @@
 
 </div>
 
-## ◈ Hubungi Saya
+## ◈ Hubungi Saya ☎
 
 <div align="center">
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&pause=1000&color=00E5FF&center=true&vCenter=true&width=760&height=60&lines=INITIALIZING+HOLOGRAM...;ARE+YOU+READY...;HI%2C+I'M+MSA;JANGAN+LUPA+BERNAFAS" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&pause=1000&color=00E5FF&center=true&vCenter=true&width=760&height=60&lines=INITIALIZING+HOLOGRAM...;PLAYER+1+READY...;HI%2C+I'M+MSA;JANGAN+LUPA+BERNAFAS" alt="Typing SVG" />
 
 <img src="https://raw.githubusercontent.com/muhammadsaktiabdillah/muhammadsaktiabdillah/main/hologram.svg" alt="Hologram profil MSA" width="100%" />
 
@@ -15,7 +15,7 @@
 
 ---
 
-## ◈ SYSTEM // PLAYER DATA 
+<h2 align="center">◈ SYSTEM // PLAYER DATA</h2>
 
 ```text
 ◢■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◣
@@ -27,7 +27,7 @@
 ◥■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◤
 ```
 
-## ◈ Hal yang "Akan Dikuasai" 😋
+<h2 align="center">◈ SKILL MATRIX // TARGET "AKAN DIKUASAI"</h2>
 
 <div align="center">
 
@@ -35,8 +35,7 @@
 
 </div>
 
-
-## ◈ Keaktifan 👾
+<h2 align="center">◈ ACTIVITY SCAN // KEAKTIFAN</h2>
 
 <div align="center">
 
@@ -48,7 +47,7 @@
 
 </div>
 
-## ◈ STREAK ANALYSIS
+<h2 align="center">◈ STREAK ANALYSIS // STATISTIK</h2>
 
 <div align="center">
 
@@ -56,17 +55,11 @@
 
 </div>
 
-
-</div>
-
-
-</div>
-
-## ◈ Hubungi Saya ☎
+<h2 align="center">◈ TRANSMIT SIGNAL // HUBUNGI SAYA</h2>
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/EMAIL-00E5FF?style=for-the-badge&logo=gmail&logoColor=04101C)](mailto:abilain008@gmail.com)
+[![Email](https://img.shields.io/badge/EMAIL-00E5FF?style=for-the-badge&logo=gmail&logoColor=04101C)](mailto:emailkamu@example.com)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-7DF9FF?style=for-the-badge&logo=instagram&logoColor=04101C)](https://www.instagram.com/msa_.lah)
 [![GitHub](https://img.shields.io/badge/GITHUB-04101C?style=for-the-badge&logo=github&logoColor=00E5FF)](https://github.com/muhammadsaktiabdillah)
 
@@ -75,4 +68,3 @@
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&pause=1500&color=7DF9FF&center=true&vCenter=true&width=760&height=40&lines=TRANSMISSION+END.;GAME+OVER%3F+NO.;PRESS+START+TO+CONTINUE" alt="footer" />
 
 </div>
-

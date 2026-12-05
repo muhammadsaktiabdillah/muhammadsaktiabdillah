@@ -1,43 +1,28 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&pause=1000&color=FFE600&center=true&vCenter=true&width=700&height=60&lines=PLAYER+1+READY...;HI%2C+I'M+MSA;JANGAN+LUPA+BERNAFAS" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&pause=1000&color=FFE600&center=true&vCenter=true&width=700&height=60&lines=PLAYER+1+READY...;HI%2C+I'M+MSA+;JANGAN+LUPA+BERNAFAS" alt="Typing SVG" />
 
-```text
-███╗   ███╗ ███████╗  █████╗
-████╗ ████║ ██╔════╝ ██╔══██╗
-██╔████╔██║ ███████╗ ███████║
-██║╚██╔╝██║ ╚════██║ ██╔══██║
-██║ ╚═╝ ██║ ███████║ ██║  ██║
-╚═╝     ╚═╝ ╚══════╝ ╚═╝  ╚═╝
+<img src="https://img.shields.io/badge/-%E1%97%A7%C2%B7%C2%B7%C2%B7%E1%97%A3%C2%B7%C2%B7%C2%B7%E1%97%A3%C2%B7%C2%B7%C2%B7%E1%97%A3-000000?style=for-the-badge" alt="pacman" />
 
-ᗧ···ᗣ···ᗣ···ᗣ···  HIGH SCORE: ∞
-```
-
-**Web Developer · Gamer · Josjis**
-📍 Jawa Barat, Indonesia
+Web Developer · Gamer · Josjis
+📍  Jawa Barat, Indonesia
 
 ![Profile Views](https://komarev.com/ghpvc/?username=muhammadsaktiabdillah&color=FFE600&style=for-the-badge&label=PLAYERS)
 ![Followers](https://img.shields.io/github/followers/muhammadsaktiabdillah?style=for-the-badge&color=FFE600&labelColor=000000&logo=github&logoColor=FFE600)
-![Status](https://img.shields.io/badge/STATUS-ONLINE-00FF66?style=for-the-badge&labelColor=000000)
 
 </div>
 
 ---
 
-## 🕹️ PLAYER SELECT
+## 🕹️ About Me
 
-```text
-════════════════════════════════════════
-  NAMA     : Muhammad Sakti Abdillah
-  CLASS    : Mahasiswa
-  FOKUS    : Web Development
-  MOTO     : Mencapai Rank IMO
-  HOBI     : Ngoding, Main Game, Turu
-  LEVEL    : ██████░░░░  Terus naik level
-════════════════════════════════════════
-```
+ NAMA     : Muhammad Sakti Abdillah
+ LEVEL    : Mahasiswa
+ FOKUS    : Web Development
+ Moto     : Mencapai Rank IMO
+ HOBI     : Ngoding, Main Game, Turu
 
-## 😋 SKILL TREE (Hal yang "Akan Dikuasai")
+## 😋 Hal Yang "Akan di Kuasai"
 
 <div align="center">
 
@@ -45,15 +30,7 @@
 
 </div>
 
-## 🎯 MISI SAAT INI
-
-- [x] Bikin profil GitHub bertema Pac-Man 👻
-- [ ] Menyelesaikan proyek web pertama
-- [ ] Belajar Python lebih dalam
-- [ ] Kontribusi ke proyek open source
-- [ ] Mencapai Rank IMO 🏆
-
-## 🍒 GAME KEAKTIFAN (Pac-Man memakan kontribusimu)
+## 🍒 Keaktifan
 
 <div align="center">
 
@@ -65,7 +42,7 @@
 
 </div>
 
-## 📊 STATISTIK
+## 📊 Statistik
 
 <div align="center">
 
@@ -73,42 +50,15 @@
 
 </div>
 
-## 🏆 PAPAN SKOR
+ ## ☎  Hubungi Saya
 
 <div align="center">
 
-| 🏅 Achievement | Status |
-| :--- | :---: |
-| Membuat profil README pertama | ✅ |
-| Menjalankan GitHub Actions | ✅ |
-| Memasang animasi Pac-Man | ✅ |
-| Pull request pertama | ⬜ |
-| Proyek pertama dapat ⭐ | ⬜ |
-
-</div>
-
-## 🗺️ PILIH LEVEL (Proyek)
-
-<div align="center">
-
-| Level | Proyek | Teknologi | Status |
-| :---: | :--- | :--- | :---: |
-| 1 | [Proyek Pertama](https://github.com/muhammadsaktiabdillah) | HTML, CSS, JS | 🟡 |
-| 2 | ??? | ??? | 🔒 |
-| 3 | ??? | ??? | 🔒 |
-
-</div>
-
-## ☎️ INSERT COIN (Hubungi Saya)
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/EMAIL-FFE600?style=for-the-badge&logo=gmail&logoColor=black)](mailto:emailkamu@example.com)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/msa_.lah)
-[![GitHub](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=FFE600)](https://github.com/muhammadsaktiabdillah)
+[![Email](https://img.shields.io/badge/Email-FFE600?style=for-the-badge&logo=gmail&logoColor=black)](mailto:emailkamu@example.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/msa_.lah?evlk=aTVxd3pyNDh4Nno2)
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&pause=1500&color=FFE600&center=true&vCenter=true&width=700&height=40&lines=GAME+OVER%3F+NO.;PRESS+START+TO+CONTINUE+%F0%9F%9F%A1" alt="footer" />
+GAME OVER? NO. PRESS START TO CONTINUE. 🟡
 
 </div>

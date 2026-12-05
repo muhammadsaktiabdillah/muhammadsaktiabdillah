@@ -26,13 +26,13 @@
 <td valign="middle">
 
 ```text
-◢■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◣
+
   NAMA     : Muhammad Sakti Abdillah
   STATUS   : Mahasiswa
   FOKUS    : Web Development
   MOTO     : Mencapai Rank IMO
   HOBI     : Ngoding, Main Game, Turu
-◥■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◤
+
 ```
 
 </td>

@@ -16,11 +16,11 @@ Web Developer · Gamer · Josjis
 
 ## 🕹️ About Me
 ```text
-> NAMA     : Muhammad Sakti Abdillah
-> LEVEL    : Mahasiswa
-> FOKUS    : Web Development
-> Moto     : Mencapai Rank IMO
-> HOBI     : Ngoding, Main Game, Turu
+ NAMA     : Muhammad Sakti Abdillah
+ LEVEL    : Mahasiswa
+ FOKUS    : Web Development
+ Moto     : Mencapai Rank IMO
+ HOBI     : Ngoding, Main Game, Turu
 ```
 
 ## 😋 Hal Yang "Akan di Kuasai"

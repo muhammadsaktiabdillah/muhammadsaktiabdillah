@@ -31,15 +31,6 @@
 
 ```
 
-</td>
-<td align="center" valign="middle">
-
-<img src="https://raw.githubusercontent.com/muhammadsaktiabdillah/muhammadsaktiabdillah/main/tetris.svg" width="230" alt="Tetris" />
-
-</td>
-</tr>
-</table>
-
 ## ◈ Hal yang "Akan Dikuasai" 😋
 
 <div align="center">

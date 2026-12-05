@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" role="img" aria-label="Hologram profil Muhammad Sakti Abdillah" xmlns:c2pa="http://c2pa.org/manifest">
+  <title>Hologram profil MSA</title>
+  <defs>
+    <linearGradient id="beam" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#00E5FF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#00E5FF" stop-opacity="0.02"/>
+    </linearGradient>
+    <radialGradient id="baseGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#00E5FF" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#00E5FF" opacity="0.14"/>
+    </pattern>
+    <clipPath id="beamClip">
+      <polygon points="270,300 530,300 640,50 160,50"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    text { font-family: 'Courier New', Courier, monospace; }
+    .float { animation: float 4s ease-in-out infinite; }
+    .flicker { animation: flicker 3s infinite; }
+    .blink { animation: blink 1.2s steps(2, start) infinite; }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    @keyframes flicker { 0%, 100% { opacity: 1; } 4% { opacity: .7; } 6% { opacity: 1; } 50% { opacity: .92; } 52% { opacity: .78; } 54% { opacity: 1; } 90% { opacity: .95; } }
+    @keyframes blink { to { visibility: hidden; } }
+  </style>
+
+  <!-- Background -->
+  <rect x="1" y="1" width="798" height="358" rx="16" fill="#04101C" stroke="#0B3A55" stroke-width="2"/>
+
+  <!-- Corner brackets -->
+  <g stroke="#00E5FF" stroke-width="2" fill="none" opacity="0.8">
+    <path d="M14,38 V14 H38"/>
+    <path d="M786,38 V14 H762"/>
+    <path d="M14,322 V346 H38"/>
+    <path d="M786,322 V346 H762"/>
+  </g>
+
+  <text x="30" y="36" font-size="11" fill="#00E5FF" opacity="0.8" letter-spacing="2">// HOLOGRAM PROFILE</text>
+  <text x="770" y="36" font-size="11" fill="#FFE600" opacity="0.9" text-anchor="end" letter-spacing="2">ID: MSA-001</text>
+
+  <!-- Floor grid -->
+  <g stroke="#00E5FF" stroke-width="1" opacity="0.22">
+    <line x1="0" y1="318" x2="800" y2="318"/>
+    <line x1="0" y1="332" x2="800" y2="332"/>
+    <line x1="0" y1="346" x2="800" y2="346"/>
+    <line x1="400" y1="305" x2="0" y2="358"/>
+    <line x1="400" y1="305" x2="100" y2="358"/>
+    <line x1="400" y1="305" x2="200" y2="358"/>
+    <line x1="400" y1="305" x2="300" y2="358"/>
+    <line x1="400" y1="305" x2="400" y2="358"/>
+    <line x1="400" y1="305" x2="500" y2="358"/>
+    <line x1="400" y1="305" x2="600" y2="358"/>
+    <line x1="400" y1="305" x2="700" y2="358"/>
+    <line x1="400" y1="305" x2="800" y2="358"/>
+  </g>
+
+  <!-- Projector base -->
+  <ellipse cx="400" cy="300" rx="150" ry="24" fill="url(#baseGlow)" opacity="0.6"/>
+  <ellipse cx="400" cy="300" rx="120" ry="18" fill="#06202F" stroke="#00E5FF" stroke-width="2">
+    <animate attributeName="stroke-opacity" values="1;0.4;1" dur="2.5s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="400" cy="300" rx="80" ry="11" fill="none" stroke="#7DF9FF" stroke-width="1.5" opacity="0.8"/>
+
+  <!-- Light beam -->
+  <polygon class="flicker" points="270,300 530,300 640,50 160,50" fill="url(#beam)"/>
+  <polygon points="270,300 530,300 640,50 160,50" fill="url(#scan)"/>
+
+  <!-- Moving scan bar -->
+  <g clip-path="url(#beamClip)">
+    <rect x="160" y="50" width="480" height="3" fill="#7DF9FF" opacity="0.55">
+      <animate attributeName="y" values="50;300" dur="3.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Rising particles -->
+  <g fill="#7DF9FF">
+    <circle cx="340" r="1.8"><animate attributeName="cy" values="292;60" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="410" r="1.5"><animate attributeName="cy" values="292;60" dur="5s" begin="1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="5s" begin="1s" repeatCount="indefinite"/></circle>
+    <circle cx="470" r="2"><animate attributeName="cy" values="292;60" dur="4.5s" begin="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="4.5s" begin="2s" repeatCount="indefinite"/></circle>
+    <circle cx="370" r="1.2"><animate attributeName="cy" values="292;60" dur="6s" begin="0.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="6s" begin="0.5s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- HUD connector lines -->
+  <g stroke="#00E5FF" stroke-width="1" stroke-dasharray="3 4" opacity="0.5" class="flicker">
+    <line x1="180" y1="140" x2="290" y2="150"/>
+    <line x1="620" y1="140" x2="510" y2="150"/>
+  </g>
+
+  <!-- Left HUD panel -->
+  <g class="flicker">
+    <rect x="30" y="90" width="150" height="108" rx="6" fill="#06202F" fill-opacity="0.6" stroke="#00E5FF" stroke-width="1.2" stroke-dasharray="5 4">
+      <animate attributeName="stroke-dashoffset" values="0;18" dur="2s" repeatCount="indefinite"/>
+    </rect>
+    <text x="44" y="112" font-size="11" fill="#FFE600" letter-spacing="1">// SKILLS</text>
+    <text x="44" y="132" font-size="11" fill="#7DF9FF">HTML · CSS · JS</text>
+    <text x="44" y="150" font-size="11" fill="#7DF9FF">NODE · PYTHON</text>
+    <text x="44" y="168" font-size="11" fill="#7DF9FF">GIT · GITHUB</text>
+    <text x="44" y="186" font-size="11" fill="#7DF9FF">VS CODE</text>
+  </g>
+
+  <!-- Right HUD panel -->
+  <g class="flicker">
+    <rect x="620" y="90" width="150" height="108" rx="6" fill="#06202F" fill-opacity="0.6" stroke="#00E5FF" stroke-width="1.2" stroke-dasharray="5 4">
+      <animate attributeName="stroke-dashoffset" values="0;18" dur="2s" repeatCount="indefinite"/>
+    </rect>
+    <text x="634" y="112" font-size="11" fill="#FFE600" letter-spacing="1">// MISSION</text>
+    <text x="634" y="132" font-size="11" fill="#7DF9FF">MOTO: RANK IMO</text>
+    <text x="634" y="154" font-size="11" fill="#FFE600" letter-spacing="1">// HOBI</text>
+    <text x="634" y="172" font-size="11" fill="#7DF9FF">CODING · GAMING</text>
+    <text x="634" y="188" font-size="11" fill="#7DF9FF">TURU</text>
+  </g>
+
+  <!-- Floating hologram -->
+  <g class="float">
+    <g class="flicker" filter="url(#glow)">
+      <!-- spinning rings -->
+      <ellipse cx="400" cy="150" rx="115" ry="30" fill="none" stroke="#00E5FF" stroke-width="1.5" opacity="0.8">
+        <animate attributeName="ry" values="30;6;30" dur="5s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="400" cy="150" rx="90" ry="8" fill="none" stroke="#7DF9FF" stroke-width="1" opacity="0.7">
+        <animate attributeName="ry" values="8;26;8" dur="4s" repeatCount="indefinite"/>
+      </ellipse>
+
+      <!-- Pac-Man emblem -->
+      <path d="M400,150 L431.1,128.2 A38,38 0 1 0 431.1,171.8 Z" fill="#00E5FF" fill-opacity="0.18" stroke="#7DF9FF" stroke-width="2" stroke-linejoin="round">
+        <animate attributeName="d" values="M400,150 L431.1,128.2 A38,38 0 1 0 431.1,171.8 Z;M400,150 L437.97,148.7 A38,38 0 1 0 437.97,151.3 Z;M400,150 L431.1,128.2 A38,38 0 1 0 431.1,171.8 Z" dur="0.7s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="402" cy="132" r="3" fill="#7DF9FF"/>
+
+      <!-- Dots -->
+      <circle cx="458" cy="150" r="4" fill="#FFE600"><animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/></circle>
+      <circle cx="484" cy="150" r="4" fill="#FFE600"><animate attributeName="opacity" values="1;0.2;1" dur="1.2s" begin="0.2s" repeatCount="indefinite"/></circle>
+      <circle cx="510" cy="150" r="4" fill="#FFE600"><animate attributeName="opacity" values="1;0.2;1" dur="1.2s" begin="0.4s" repeatCount="indefinite"/></circle>
+
+      <!-- Name and info -->
+      <text x="400" y="232" font-size="18" font-weight="bold" fill="#BFF8FF" text-anchor="middle" letter-spacing="2">MUHAMMAD SAKTI ABDILLAH</text>
+      <text x="400" y="252" font-size="11" fill="#00E5FF" text-anchor="middle" letter-spacing="3">WEB DEVELOPER · GAMER · MAHASISWA</text>
+      <circle cx="310" cy="268" r="3.5" fill="#00FF66" class="blink"/>
+      <text x="320" y="272" font-size="11" fill="#7DF9FF" letter-spacing="1">ONLINE · JAWA BARAT, ID</text>
+    </g>
+  </g>
+
+  <text x="400" y="352" font-size="10" fill="#00E5FF" text-anchor="middle" letter-spacing="3" opacity="0.7" class="blink">[ SCAN COMPLETE ]</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowODc0ZWNlNi1iODkyLTQ3NDQtYTQ2Mi01MjM0ODE4ZmU0ODgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaIx+/dB45nuZ1SnWlLbbRlgAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo3MzZiOGYzYy1iOWNkLTRlNjEtYTE5MC0xZWFkNDA1MWYwZGFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoZfsm6V0NRvuzzso60U7cuAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggIeawo+rsjHl0Eexo71TeR55CTCda+V+9cIffu+Q2J/qkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFymxBazw6/hWd8/JkSEddMAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYINQsGelDMjgfPaozyM3pDFV6WLLo54gcYhmCvXchzzEeZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSHSZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjA4NzRlY2U2LWI4OTItNDc0NC1hNDYyLTUyMzQ4MThmZTQ4OC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmEwN2ViYWI0LTAyMTktNDk1ZC05N2FjLTQxMGUyZWJhZDhiY3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAh5rCj6uyMeXQR7GjvVN5HnkJMJ1r5X71wh9+75DYn+qJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggt7+zHKAMdgPmaAv4eUQK6mpt712Fmci+BsD/HwG7aBCiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggSLuKev5k+BBTYZUaSHPpVMWWW59rU6O+AsyqP4jYegt0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEThq3mwycnzps0fFF2Z6nrzCuzpl5ILavcNha0T8a38ECagXlczbpzJgQnGHwfvsrbh53+rjWalRphJwLdTxm0=</c2pa:manifest></metadata></svg>

@@ -1,3 +1,8 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/muhammadsaktiabdillah/muhammadsaktiabdillah/main/hologram.svg" alt="Hologram profil MSA" width="100%" />
+
+</div>
  <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&pause=1000&color=FFE600&center=true&vCenter=true&width=700&height=60&lines=ARE+YOU+READY...;HI%2C+I'M+MSA+;JANGAN+LUPA+BERNAFAS" alt="Typing SVG" />

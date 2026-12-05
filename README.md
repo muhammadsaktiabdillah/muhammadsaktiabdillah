@@ -17,6 +17,8 @@
 
 ## ◈ PLAYER DATA
 
+<div align="center">
+  
 ```text
 ◢■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◣
   NAMA     : Muhammad Sakti Abdillah

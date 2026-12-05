@@ -21,15 +21,28 @@
 <tr>
 <td valign="middle">
 
-```text
+<table width="100%">
+<tr>
+<td valign="middle">
 
+```text
+◢■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◣
   NAMA     : Muhammad Sakti Abdillah
   STATUS   : Mahasiswa
   FOKUS    : Web Development
   MOTO     : Mencapai Rank IMO
   HOBI     : Ngoding, Main Game, Turu
-
+◥■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◤
 ```
+
+</td>
+<td align="center" valign="middle">
+
+<img src="https://raw.githubusercontent.com/muhammadsaktiabdillah/muhammadsaktiabdillah/main/dino-bw.svg" width="500" alt="Dino run" />
+
+</td>
+</tr>
+</table>
 
 ## ◈ Hal yang "Akan Dikuasai" 😋
 

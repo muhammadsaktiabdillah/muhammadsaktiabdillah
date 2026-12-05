@@ -15,7 +15,7 @@
 
 ---
 
-## ◈ SYSTEM // PLAYER DATA
+## ◈ SYSTEM // PLAYER DATA 
 
 ```text
 ◢■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◣
@@ -27,7 +27,7 @@
 ◥■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◤
 ```
 
-## ◈ Hal yang "Akan Dikuasai"
+## ◈ Hal yang "Akan Dikuasai" 😋
 
 <div align="center">
 
@@ -36,7 +36,7 @@
 </div>
 
 
-## ◈ Keaktifan
+## ◈ Keaktifan 👾
 
 <div align="center">
 
@@ -62,7 +62,7 @@
 
 </div>
 
-## ◈ Hubungi Saya
+## ◈ Hubungi Saya ☎
 
 <div align="center">
 

@@ -3,9 +3,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&pause=1000&color=00E5FF&center=true&vCenter=true&width=760&height=60&lines=INITIALIZING+HOLOGRAM...;PLAYER+1+READY...;HI%2C+I'M+MSA;JANGAN+LUPA+BERNAFAS" alt="Typing SVG" />
 
 <img src="https://raw.githubusercontent.com/muhammadsaktiabdillah/muhammadsaktiabdillah/main/hologram.svg" alt="Hologram profil MSA" width="100%" />
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&pause=1000&color=FFE600&center=true&vCenter=true&width=700&height=60&lines=PLAYER+1+READY...;HI%2C+I'M+NAMA+KAMU;INSERT+COIN+TO+CONTINUE" alt="Typing SVG" />
 
 **Web Developer · Gamer · Josjis**
 📍 Jawa Barat, Indonesia
@@ -28,6 +25,7 @@
   FOKUS    : Web Development
   MOTO     : Mencapai Rank IMO
   HOBI     : Ngoding, Main Game, Turu
+  LEVEL    : ██████░░░░  Terus naik level
 ◥■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◤
 ```
 
@@ -79,3 +77,4 @@
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&pause=1500&color=7DF9FF&center=true&vCenter=true&width=760&height=40&lines=TRANSMISSION+END.;GAME+OVER%3F+NO.;PRESS+START+TO+CONTINUE" alt="footer" />
 
 </div>
+

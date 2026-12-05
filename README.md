@@ -39,6 +39,7 @@
 </td>
 </tr>
 </table>
+
 ## ◈ Hal yang "Akan Dikuasai" 😋
 
 <div align="center">

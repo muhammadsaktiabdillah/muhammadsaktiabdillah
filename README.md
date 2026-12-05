@@ -6,6 +6,7 @@
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&pause=1000&color=FFE600&center=true&vCenter=true&width=700&height=60&lines=PLAYER+1+READY...;HI%2C+I'M+NAMA+KAMU;INSERT+COIN+TO+CONTINUE" alt="Typing SVG" />
+
 **Web Developer · Gamer · Josjis**
 📍 Jawa Barat, Indonesia
 

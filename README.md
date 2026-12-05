@@ -52,7 +52,7 @@
 
 </div>
 
-☎ ##  Hubungi Saya
+ ## ☎  Hubungi Saya
 
 <div align="center">
 

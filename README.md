@@ -83,7 +83,7 @@
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/EMAIL-00E5FF?style=for-the-badge&logo=gmail&logoColor=04101C)](abilain008@gmail.com)
+[![Email](https://img.shields.io/badge/EMAIL-00E5FF?style=for-the-badge&logo=gmail&logoColor=04101C)](mailto:abilain008@gmail.com)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-7DF9FF?style=for-the-badge&logo=instagram&logoColor=04101C)](https://www.instagram.com/msa_.lah)
 [![GitHub](https://img.shields.io/badge/GITHUB-04101C?style=for-the-badge&logo=github&logoColor=00E5FF)](https://github.com/muhammadsaktiabdillah)
 
